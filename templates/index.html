@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>PronoAI Local</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="title">🔥 PronoAI LOCAL</div>
+  <button class="refresh" onclick="hardRefresh()">🔄 Refresh</button>
+</header>
+
+<section class="section">
+  <h2>🔴 Matchs en Direct</h2>
+  <div class="grid" id="liveGrid">
+    {% for m in live_matches %}
+      <div class="card live">
+        <div class="teams">
+          <span>{{ m.home_name }}</span><span class="vs">VS</span><span>{{ m.away_name }}</span>
+        </div>
+        <div class="mini">
+          <span class="minute">{{ m.minute }}'</span>
+          <span class="score">{{ m.home_goals }} - {{ m.away_goals }}</span>
+        </div>
+
+        <button class="btn" onclick="predictMatch({{ m.id }})">Analyser Live</button>
+        <div class="result" id="result-{{ m.id }}"></div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <h2>📅 Matchs à venir</h2>
+  <div class="grid" id="upcomingGrid">
+    {% for m in upcoming_matches %}
+      <div class="card">
+        <div class="teams">
+          <span>{{ m.home_name }}</span><span class="vs">VS</span><span>{{ m.away_name }}</span>
+        </div>
+
+        <button class="btn" onclick="predictMatch({{ m.id }})">Analyser</button>
+        <div class="result" id="result-{{ m.id }}"></div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

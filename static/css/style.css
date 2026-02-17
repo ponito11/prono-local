@@ -1,0 +1,148 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #111a33, #070b16 65%);
+  color:#e8eefc;
+}
+
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 22px;
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top:0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.title{
+  font-size:24px;
+  font-weight:900;
+}
+
+.refresh{
+  background:#3b82f6;
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:800;
+}
+
+.section{
+  padding:18px 22px;
+}
+
+h2{
+  margin: 10px 0 14px;
+  color:#cfe3ff;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap:14px;
+}
+
+.card{
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius:16px;
+  padding:16px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.35);
+}
+
+.card.live{
+  border-color: rgba(239,68,68,0.55);
+}
+
+.teams{
+  display:flex;
+  justify-content:space-between;
+  font-weight:700;
+  font-size:16px;
+}
+
+.vs{ opacity:0.65; }
+
+.mini{
+  margin-top:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.minute{
+  color:#fb7185;
+  font-weight:900;
+}
+
+.score{
+  font-weight:900;
+  font-size:18px;
+}
+
+.btn{
+  width:100%;
+  margin-top:12px;
+  background:#3b82f6;
+  border:none;
+  padding:10px 12px;
+  color:white;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:800;
+}
+
+.result{ margin-top:12px; }
+
+.pred{
+  background: rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius:14px;
+  padding:12px;
+}
+
+.best{
+  color:#22c55e;
+  font-weight:900;
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+.pill{
+  background: rgba(255,255,255,0.08);
+  padding:4px 8px;
+  border-radius:10px;
+  font-weight:800;
+  color:#dbeafe;
+}
+
+.meta{
+  margin-top:8px;
+  color:#a8b3d1;
+  font-size:13px;
+}
+
+.table{ margin-top:10px; }
+
+.row{
+  display:grid;
+  grid-template-columns: 1.6fr 0.7fr 0.7fr;
+  padding:6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.row.head{
+  color:#60a5fa;
+  font-weight:900;
+  border-bottom: 1px solid rgba(96,165,250,0.35);
+}
+
+.loading{ color:#93c5fd; font-weight:800; }
+.error{ color:#fb7185; font-weight:800; }
